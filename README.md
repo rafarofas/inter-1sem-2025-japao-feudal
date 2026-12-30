@@ -9,7 +9,7 @@
 ### 2025-01
 
 ## Integrantes
-- [Rafael Nascimento](https://github.com/tec-Rafael)
+- [Rafael Nascimento](https://github.com/rafarofas)
 - [Ricardo D'Ávila](https://github.com/tec-ricardo)
 - [Pedro Veiga](https://github.com/pedro-veiga18)
 - [Gustavo Santana](https://github.com/tec-guga)
